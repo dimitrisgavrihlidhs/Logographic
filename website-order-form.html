@@ -1,0 +1,22 @@
+<!-- Paste on logographic.xyz. Sends bookings straight to the app (admin sees them as 'Νέες'). -->
+<form id="lg-order">
+  <input name="customer_name" placeholder="Όνομα" required>
+  <input name="customer_email" type="email" placeholder="Email">
+  <input name="customer_phone" placeholder="Τηλέφωνο" required>
+  <select name="shoot_type"><option>Γάμος</option><option>Βάπτιση</option><option>Φωτογράφιση</option><option>Ακίνητα</option></select>
+  <select name="needs"><option value="photo">Φωτογραφία</option><option value="video">Βίντεο</option></select>
+  <input name="location" placeholder="Τοποθεσία">
+  <input name="date" type="date" required><input name="from" type="time" required><input name="to" type="time" required>
+  <textarea name="notes" placeholder="Σημειώσεις"></textarea>
+  <button>Κράτηση</button>
+</form>
+<script>
+const SUPABASE_URL='https://YOUR-PROJECT.supabase.co', KEY='YOUR-ANON-KEY';
+document.getElementById('lg-order').onsubmit=async e=>{
+  e.preventDefault(); const f=Object.fromEntries(new FormData(e.target));
+  const body={customer_name:f.customer_name,customer_email:f.customer_email,customer_phone:f.customer_phone,shoot_type:f.shoot_type,needs:f.needs,location:f.location,notes:f.notes,
+    starts_at:new Date(f.date+'T'+f.from).toISOString(),ends_at:new Date(f.date+'T'+f.to).toISOString()};
+  const r=await fetch(SUPABASE_URL+'/rest/v1/orders',{method:'POST',headers:{apikey:KEY,Authorization:'Bearer '+KEY,'Content-Type':'application/json',Prefer:'return=minimal'},body:JSON.stringify(body)});
+  alert(r.ok?'Ευχαριστούμε! Θα επικοινωνήσουμε σύντομα.':'Κάτι πήγε στραβά, δοκιμάστε ξανά.'); if(r.ok)e.target.reset();
+};
+</script>
