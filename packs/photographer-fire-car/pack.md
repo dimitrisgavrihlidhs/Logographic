@@ -6,7 +6,7 @@
 | Aspect | 9:16 |
 | Edit | full |
 | Narrator | Christopher (en-US-ChristopherNeural) |
-| Approved | — (draft) |
+| Approved | 2026-12-09 |
 
 ## Angle
 A photographer finds a car burning alone on an empty road at dusk and keeps creeping closer for "the perfect shot", eyes glued to the viewfinder. A tyre bursts, he dives clear, the camera flies and fires in mid-air — and the best frame of his life is a blurry photo of his own shoes. The long zoom lens sat unused in his bag the whole time. Comedy beat, nobody hurt; the payoff doubles as a safety tip (shoot fire from a distance, use the zoom).
