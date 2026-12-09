@@ -101,3 +101,6 @@ punches: 3.2 (shutter click), 5.0 (twist "kept walking in"), 14.6 (zoom lens pee
 shakes: 20.0 (tyre burst), 23.2 (lands in ditch)
 overlays (post, not generated): "20 m" → "10 m" → "3 m" distance tags on the green ring 3.6–9.8; "ISO 6400 · 1/8000" readout on the viewfinder macro 7.0–8.0
 sfx: shutter clicks on 3.2 / 15.4–16.0 (burst) / 22.4 (mid-air click); tyre burst 20.0; record-scratch or silence beat on 26.0
+
+## Generated sheets (2026-12-09 · Seedream 5.5 · OpenArt › Personal Project › Fire-Car Shot)
+All 8 sheets in `sheets/` (preview: `sheets/_contact.jpg`). Notes: style key leans slightly more photoreal than the formula; prop-car-scorched kept a dusk-sky backdrop instead of sand (fine as a reference).
