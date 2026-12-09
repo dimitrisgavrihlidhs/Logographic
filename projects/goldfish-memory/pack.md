@@ -11,7 +11,7 @@
 
 ## Stage log
 - [x] Topic & settings
-- [ ] Voice
+- [~] Voice (awaiting pick; default A)
 - [ ] Brief
 - [ ] Style key
 - [ ] Assets
@@ -19,3 +19,12 @@
 - [ ] Clips
 - [ ] Voice & cut
 - [ ] Delivery
+
+## Voice
+| Option | Voice | Tone |
+|--------|-------|------|
+| A (default) | Ryan, US male | Warm documentary, wry |
+| B | Amy, US female | Bright, friendly |
+| C | Alan, UK male | Dry British nature-doc |
+| D | Lessac, US neutral | Clean explainer |
+Pace: ~150 wpm (~140 words for 60s)
